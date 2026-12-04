@@ -4,9 +4,9 @@
 <body>
 	<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946–1956).svg" width="80px">
 	<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg" height="80px">
-Декларация о суверенном статусе и гражданстве СССР
+<p>Декларация о суверенном статусе и гражданстве СССР</p>
 
-Декларация 
+<p>Декларация</p>
 
 О подтверждении статуса Свободнорождённого Суверенного  Гражданина Союза Советских Социалистических Республик 
 
