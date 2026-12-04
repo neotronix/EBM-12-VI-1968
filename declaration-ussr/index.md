@@ -87,8 +87,7 @@
 
 <p><span class="font-red" style="color:#800000"><b><i>Евгений Владиславович Масленников-Селивёрстов</i></b></span></p>
 
-<a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Паспорт гражданина СССР</a>: • III-СО № 688304 выдан 3/VIII 1984 года; • IV-ДА № 606724 выдан 31 мая 1995 года.
-
-<a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Свидетельство о рождении СССР</a>:
+<p><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Паспорт гражданина СССР</a>: • III-СО № 688304 выдан 3/VIII 1984 года; • IV-ДА № 606724 выдан 31 мая 1995 года.
+<br><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Свидетельство о рождении СССР</a>: выдано бюро Записей актов гражданского состояния 10 VII 1968 года.</p>
 </body>
 </html>
