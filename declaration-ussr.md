@@ -1,3 +1,9 @@
+<html>
+<link href="/EBM-12-VI-1968/css/style.css" rel="stylesheet" type="text/css">
+<!-- style type="text/css"></style -->
+<body>
+	<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946–1956).svg" width="80px">
+	<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg" height="80px">
 Декларация о суверенном статусе и гражданстве СССР
 
 Декларация 
@@ -74,3 +80,5 @@
 Рожден:
 Паспорт СССР (серия, номер):
 Свидетельство о рождении СССР:
+</body>
+</html>
