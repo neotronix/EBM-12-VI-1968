@@ -20,7 +20,7 @@
 <br>• Декларации прав и свобод человека № 2393-1 от 5 сентября 1991 года;
 <br>• Постановлений 1-го съезда граждан СССР от 29–30 декабря 1991 года;
 <br>• Суверенного законодательства Союза ССР;
-<br>• Государственного герба СССР <a href="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946%E2%80%931956).svg" target="_blank">1946-1956</a> 16 лент Республик;
+<br>• <a href="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946%E2%80%931956).svg" target="_blank">Государственного герба СССР</a> 1946 года, 16 лент Республик;
 <br>• Актов, Постановлений и Декретов <a href="https://governmentussr.com/" target="_blank">Государственного комитета по чрезвычайному положению</a> (ГКЧП) СССР
 </p>
 
