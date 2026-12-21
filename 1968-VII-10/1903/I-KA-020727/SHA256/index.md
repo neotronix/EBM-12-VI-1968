@@ -6,8 +6,8 @@
 	<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946–1956).svg" width="80px">
 	<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg" height="80px">
 	<span class="font-red" style="color:#800000"><b>Суверенный Союз Советских Социалистических Республик</b></span><br>
-<span style="font-size:0.8em;">СССР, Union of Soviet Socialist Republics, USSR, Soviet Union, SU 02, SUR 002<br>
-	Конституция (Основной Закон) 1936, 1977 г.г.<br>
+<span style="font-size:0.8em;">СССР, Union of Soviet Socialist Republics, USSR, Soviet Union, SU 02, SUR 002.<br>
+	Конституция (Основной Закон) 1936, 1977<br>
 Совет Министров, Государственный Комитет по Чрезвычайному Положению.<br>
 Комитет Государственной Безопасности. Государственный Банк (UN ID 990467).<br>
 Суверенное Международное Казначейство М1, Государственное Казначейство (UN ID 26139).<br>
