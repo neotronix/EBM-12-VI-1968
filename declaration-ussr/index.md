@@ -36,7 +36,7 @@
 <br>• <a href="https://governmentussr.com/zakonodatelstvo-sssr/deklaratsiya-prav-i-svobod-cheloveka-sssr/" target="_blank">Декларации прав и свобод человека</a> от 22 ноября 1991 года № 1920-1;
 <br>• Постановлений 1-го съезда граждан СССР от 29–30 декабря 1991 года;
 <br>• Суверенного законодательства Союза ССР;
-<br>• <a href="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946%E2%80%931956).svg" target="_blank">Государственного герба СССР</a> 1946 года, 16 лент Республик;
+<br>• <a href="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946%E2%80%931956).svg" target="_blank">Государственного герба СССР</a> 1946 года о 16-ти лентах 16-ти Республик;
 <br>• системы координат <a href="https://sk42.org/map/ru/" target="_blank">СК-42</a> (открыватель астроном-геодезист Феодо́сий Никола́евич Красо́вский);
 <br>• Актов, Постановлений и Декретов <a href="https://governmentussr.com/" target="_blank">Государственного комитета по чрезвычайному положению</a> (ГКЧП) СССР
 </p>
