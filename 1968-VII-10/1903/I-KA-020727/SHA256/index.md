@@ -7,7 +7,7 @@
 	<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg" height="80px">
 	<span class="font-red" style="color:#800000"><b>Суверенный Союз Советских Социалистических Республик</b></span><br>
 СССР, Union of Soviet Socialist Republics, USSR, Soviet Union, SU 02, SUR 002<br>
-Конституция (Основной Закон) 1936, 1977 г.г.<br>
+<span style="font-size:0.5em;">Конституция (Основной Закон) 1936, 1977 г.г.<br>
 Совет Министров, Государственный Комитет по Чрезвычайному Положению.<br>
 Комитет Государственной Безопасности. Государственный Банк (UN ID 990467).<br>
 Суверенное Международное Казначейство М1, Государственное Казначейство (UN ID 26139).<br>
@@ -17,7 +17,8 @@
 Народно-освободительное движение (UN 557303).<br>
 Народно-государственный орган Народное Дело ОГРН 1177700018330 (UN 557328)<br>
 г. Москва, Ярославское шоссе, дом 124, 129347<br>
-https://governmentussr.com | info@governmentussr.com
+<a href="https://governmentussr.com" target="_blank">https://governmentussr.com</a>
+	<br>info@governmentussr.com</span>
 </div>
 	<p>В соответствии с <a href="https://www.un.org/ru/documents/decl_conv/declarations/declhr.shtml" target="_blank">Всеобщей Декларацией прав человека</a>, принятой и провозглашенной Генеральной Ассамблеей ООН 10 декабря 1948 года, <a href="https://www.un.org/ru/documents/decl_conv/conventions/pactecon.shtml" target="_blank">Международным пактом об экономических, социальных и культурных правах</a>, <a href="https://www.un.org/ru/documents/decl_conv/conventions/pactpol.shtml" target="_blank">Международным пактом о гражданских и политических правах</a>, <a href="https://docs.cntd.ru/document/901836567" target="_blank">Декларацией прав и свобод человека</a> принятой 5 сентября 1991 года <a href="https://base.garant.ru/6334589/" target="_blank">№ 2393-I</a> съездом народных депутатов СССР (Союз Советских Социалистических Республик), постановлением Верховного Совета РСФСР (Российская Советская Федеративная Социалистическая Республика *, Российская Федерация, Россия **) от 22 ноября 1991 года <a href="https://docs.cntd.ru/document/9005146" target="_blank">N 1920-I</a> <a href="https://normativ.kontur.ru/document?moduleId=1&documentId=1312" target="_blank">«О</a> <a href="https://docs.cntd.ru/document/9005146" target="_blank">Декларации прав и свобод человека и гражданина»</a>, <a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-ussr/" target="_blank">Декларацией о суверенном статусе и гражданстве СССР</a>. 
 </p>
