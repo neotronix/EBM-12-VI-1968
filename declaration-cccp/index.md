@@ -30,19 +30,20 @@
 
 <p>На основании: 
 <br>• Манифеста Николая II от 26 февраля 1903 года; 
-<br>• Конституций СССР (Основной закон) <a href="https://statearchive.ru/465" target="_blank">1936</a> (02 SU, 002 SUR, U.S.S.R., 16 республик), 1977 гг.;
+<br>• Конституций СССР (Основной закон) <a href="https://statearchive.ru/465" target="_blank">1936</a> (02 SU, 002 SUR, U.S.S.R., 16 республик), <a href="https://governmentussr.com/zakonodatelstvo-sssr/konstitutsiya-sssr/konstitutsiya-1977g/" target="_blank">1977</a> гг.;
 <br>• Законов СССР о гражданстве 1938, 1978 гг.;
-<br>• системы координат <a href="https://sk42.org/map/ru/" target="_blank">СК-42</a> (открыватель астроном-геодезист Феодо́сий Никола́евич Красо́вский);
-<br>• <a href="https://docs.cntd.ru/document/901836567" target="_blank">Декларации прав и свобод человека</a> № 2393-1 от 5 сентября 1991 года;
+<br>• <a href="https://docs.cntd.ru/document/901836567" target="_blank">Декларации прав и свобод человека</a> от 5 сентября 1991 года № 2393-1;
+<br>• <a href="https://governmentussr.com/zakonodatelstvo-sssr/deklaratsiya-prav-i-svobod-cheloveka-sssr/" target="_blank">Декларации прав и свобод человека</a> от 22 ноября 1991 года № 1920-1;
 <br>• Постановлений 1-го съезда граждан СССР от 29–30 декабря 1991 года;
 <br>• Суверенного законодательства Союза ССР;
-<br>• <a href="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946%E2%80%931956).svg" target="_blank">Государственного герба СССР</a> 1946 года, 16 лент Республик;
-<br>• Актов, Постановлений и Декретов <a href="https://governmentussr.com/" target="_blank">Государственного комитета по чрезвычайному положению</a> (ГКЧП) СССР
+<br>• <a href="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946%E2%80%931956).svg" target="_blank">Государственного герба СССР</a> 1946 года о 16-ти лентах 16-ти Республик;
+<br>• системы координат <a href="https://sk42.org/map/ru/" target="_blank">СК-42</a> (открыватель астроном-геодезист Феодо́сий Никола́евич Красо́вский);
+<br>• Актов, Постановлений и Декретов <a href="https://governmentussr.com/doc/gosudarstvennyy-komitet-po-chrezvychaynomu-polozheniyu-sssr/" target="_blank">Государственного комитета по чрезвычайному положению</a>, <a href="https://governmentussr.com/doc/smpk-svetlaya-velikaya-rus/" target="_blank">Суверенного Международного потребительского кооператива Светлая Великая Русь</a>, <a href="https://governmentussr.com/doc/voenno-narodnyy-sovet-sssr/" target="_blank">Военно-Народного Совета</a>, <a href="https://governmentussr.com/doc/vsemirnyy-sovet-suverenov/" target="_blank">Всемирного Совета Суверенов</a>, <a href="https://governmentussr.com/doc/tsentralnyy-ispolnitelnyy-komitet-sssr/" target="_blank">Центрального Исполнительного Комитета</a>, <a href="https://governmentussr.com/doc/narodno-osvoboditelnoe-dvizhenie-sssr/" target="_blank">Народно-Освободительного Движения</a>, <a href="https://governmentussr.com/doc/komitet-gosudarstvennoy-bezopasnosti/" target="_blank">Комитета Государственной Безопасности</a>, <a href="https://governmentussr.com/doc/gosudarstvennyy-bank-sssr/" target="_blank">Государственного Банка</a>, <a href="https://governmentussr.com/pravitelstvo/suverennoe-mezhdunarodnoe-kaznacheystvo-m1/" target="_blank">Суверенного Международного Казначейства М1</a>, <a href="https://governmentussr.com/doc/smpk-svetlaya-velikaya-rus/" target="_blank">Государственного Казначейства</a>
 </p>
 
 <p>ПРОВОЗГЛАШАЮ:</p>
 
-<p>Я признаю себя Человеком с гражданством Союза Советских Социалистических Республик (СССР) по рождению, как потомок по прямой нисходящей линии свободнорождённых Граждан СССР, советского Народа-Победителя. Моё гражданство СССР пожизненное, безсрочное, неотъемлемое и переходящее по наследству.</p>
+<p>Я признаю себя <a href="https://web.archive.org/web/20240224124021im_/https://governmentussr.su/upload/medialibrary/108/rzaglrsy98lrkcl66pzdg5wtbwu8ktau/RA-M1-Suverennyy-Globalnyy-Akt-10.03.2023-goda-11.03.2023-goda_Stranitsa_17.jpg" target="_blank">Человеком</a> с гражданством Суверенного Союза Советских Социалистических Республик (СССР) по рождению, как потомок по прямой нисходящей линии свободнорождённых Граждан СССР, советского Народа-Победителя. Моё гражданство СССР пожизненное, безсрочное, неотъемлемое и переходящее по наследству.</p>
 
 <p>Декларирую себя Свободнорождённым Суверенным Субъектом Безпрерывного Пожизненного Права — Мужчиной, признающим исключительно высшее Божественное и Континентальное право, а также обладающим абсолютным правовым иммунитетом и полной неприкосновенностью со стороны Адмиралтейского права, Римского права, равно как и Единообразного Торгового Кодекса (UCC).</p>
 
@@ -108,6 +109,9 @@
 
 <p><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Паспорт гражданина СССР</a>: • III-СО № 688304 выдан 3/VIII 1984 года; • IV-ДА № 606724 выдан 31 мая 1995 года.
 <br><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Свидетельство о рождении</a>: выдано бюро записей актов гражданского состояния советов народных депутатов трудящихся Республики в составе СССР 10 VII 1968 года на основании записи акта о рождении за № 1903 произведенной в государственной книге записей актов гражданского состояния о рождении 1968 года VII месяца 10 числа.</p>
-https://clck.su/cccp | SHA256 1F8DE3FDC2C61647E697243FC05CDB83C12CCC75987658D584690928427CFA34
+eugene.maslennikov@gmail.com<br>
+<a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-ussr/" target="_blank">https://clck.su/ussr</a> | SHA256 1F8DE3FDC2C61647E697243FC05CDB83C12CCC75987658D584690928427CFA34
+
+<p><a href="https://web.archive.org/web/20240224124021im_/https://governmentussr.su/upload/medialibrary/108/rzaglrsy98lrkcl66pzdg5wtbwu8ktau/RA-M1-Suverennyy-Globalnyy-Akt-10.03.2023-goda-11.03.2023-goda_Stranitsa_17.jpg" target="_blank"><img src="https://web.archive.org/web/20240224124021im_/https://governmentussr.su/upload/medialibrary/108/rzaglrsy98lrkcl66pzdg5wtbwu8ktau/RA-M1-Suverennyy-Globalnyy-Akt-10.03.2023-goda-11.03.2023-goda_Stranitsa_17.jpg" width="108px"></a></p>
 </body>
 </html>
