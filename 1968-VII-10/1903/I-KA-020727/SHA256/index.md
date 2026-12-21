@@ -2,7 +2,7 @@
 <link href="/EBM-12-VI-1968/css/style.css" rel="stylesheet" type="text/css">
 <!-- style type="text/css"></style -->
 <body>
-<div style="display: inline-block; float:left; width: 150px; height: 100px; margin-right: 10px;">
+<div style="display: inline-block; float:left; width: 250px; height:; margin-right: 10px;">
 	<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946–1956).svg" width="80px">
 	<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg" height="80px">
 	Суверенный Союз Советских Социалистических Республик</div>
