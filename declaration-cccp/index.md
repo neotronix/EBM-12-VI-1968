@@ -2,8 +2,24 @@
 <link href="/EBM-12-VI-1968/css/style.css" rel="stylesheet" type="text/css">
 <!-- style type="text/css"></style -->
 <body>
+<div style="display: inline-block; float:left; width: 250px; height:; margin-right: 10px;">
 <a href="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946–1956).svg" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946–1956).svg" width="80px"></a>
 <a href="https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg" height="80px"></a>
+<span class="font-red" style="color:#800000"><b>Суверенный Союз Советских Социалистических Республик</b></span><br>
+<span style="font-size:0.8em;">СССР, Union of Soviet Socialist Republics, USSR, Soviet Union, SU 02, SUR 002.<br>
+Конституция (Основной Закон) 1936, 1977<br>
+Совет Министров, Государственный Комитет по Чрезвычайному Положению.<br>
+Комитет Государственной Безопасности. Государственный Банк (UN ID 990467).<br>
+Суверенное Международное Казначейство М1, Государственное Казначейство (UN ID 26139).<br>
+Государственный Международный Фонд Казна РА ОГРН 1136400002034.<br>
+Суверенный Международный потребительский кооператив Светлая Великая Русь ОГРН 187746690251.<br>
+Государственная служба Союз – Антитеррор ОГРН 1087799032815.<br>
+Народно-освободительное движение (UN 557303).<br>
+Народно-государственный орган Народное Дело ОГРН 1177700018330 (UN 557328)<br>
+г. Москва, Ярославское шоссе, дом 124, 129347<br>
+<a href="https://governmentussr.com" target="_blank">https://governmentussr.com</a>
+<br>info@governmentussr.com</span>
+</div>
 <p>Декларация о суверенном статусе и гражданстве СССР</p>
 
 <p>Декларация</p>
