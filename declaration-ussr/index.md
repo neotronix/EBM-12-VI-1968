@@ -32,7 +32,8 @@
 <br>• Манифеста Николая II от 26 февраля 1903 года; 
 <br>• Конституций СССР (Основной закон) <a href="https://statearchive.ru/465" target="_blank">1936</a> (02 SU, 002 SUR, U.S.S.R., 16 республик), <a href="https://governmentussr.com/zakonodatelstvo-sssr/konstitutsiya-sssr/konstitutsiya-1977g/" target="_blank">1977</a> гг.;
 <br>• Законов СССР о гражданстве 1938, 1978 гг.;
-<br>• <a href="https://docs.cntd.ru/document/901836567" target="_blank">Декларации прав и свобод человека</a> № 2393-1 от 5 сентября 1991 года;
+<br>• <a href="https://docs.cntd.ru/document/901836567" target="_blank">Декларации прав и свобод человека</a> от 5 сентября 1991 года № 2393-1;
+<br>• <a href="https://docs.cntd.ru/document/901836567" target="_blank">Декларации прав и свобод человека</a> от 22 ноября 1991 года № 1920-1;
 <br>• Постановлений 1-го съезда граждан СССР от 29–30 декабря 1991 года;
 <br>• Суверенного законодательства Союза ССР;
 <br>• <a href="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946%E2%80%931956).svg" target="_blank">Государственного герба СССР</a> 1946 года, 16 лент Республик;
