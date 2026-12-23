@@ -109,7 +109,8 @@
 
 <p><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Паспорт гражданина СССР</a>: • III-СО № 688304 выдан 3/VIII 1984 года; • IV-ДА № 606724 выдан 31 мая 1995 года.
 <br><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Свидетельство о рождении</a>: выдано бюро записей актов гражданского состояния советов народных депутатов трудящихся Республики в составе СССР 10 VII 1968 года на основании записи акта о рождении за № 1903 произведенной в государственной книге записей актов гражданского состояния о рождении 1968 года VII месяца 10 числа.</p>
-eugene.maslennikov@gmail.com <a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-cccp/" target="_blank">https://clck.su/cccp</a><br>
+<span class="webdings font-red" style="color:">« « « « « « « « « « « « « « « «</span>
+eugene.maslennikov@gmail.com • <a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-cccp/" target="_blank">https://clck.su/cccp</a><br>
 Опубликовано в 24 день месяца мая 2026 года 7535 лѣта<br>
 SHA256 1F8DE3FDC2C61647E697243FC05CDB83C12CCC75987658D584690928427CFA34
 
