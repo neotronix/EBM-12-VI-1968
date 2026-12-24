@@ -18,7 +18,7 @@
 Народно-государственный орган Народное Дело ОГРН 1177700018330 (UN 557328)<br>
 г. Москва, Ярославское шоссе, дом 124, 129347<br>
 <a href="https://governmentussr.com" target="_blank">https://governmentussr.com</a>
-<br>info@governmentussr.com</span>
+info@governmentussr.com https://gosbankussr.net https://wsboh.org</span>
 </div>
 <p>Декларация о суверенном статусе и гражданстве СССР</p>
 
