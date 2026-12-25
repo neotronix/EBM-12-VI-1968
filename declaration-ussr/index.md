@@ -115,7 +115,6 @@ eugene.maslennikov@gmail.com • <a href="https://neotronix.github.io/EBM-12-VI-
 SHA256 1F8DE3FDC2C61647E697243FC05CDB83C12CCC75987658D584690928427CFA34
 
 <p>
-<a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-ussr/liveborn_EBM-GH.pdf" target="_blank"><img src="https://neotronix.github.io/EBM-12-VI-1968/declaration-ussr/liveborn_EBM-GH.pdf" width="108px"></a>
-<a href="https://web.archive.org/web/20240224124021im_/https://governmentussr.su/upload/medialibrary/108/rzaglrsy98lrkcl66pzdg5wtbwu8ktau/RA-M1-Suverennyy-Globalnyy-Akt-10.03.2023-goda-11.03.2023-goda_Stranitsa_17.jpg" target="_blank"><img src="https://web.archive.org/web/20240224124021im_/https://governmentussr.su/upload/medialibrary/108/rzaglrsy98lrkcl66pzdg5wtbwu8ktau/RA-M1-Suverennyy-Globalnyy-Akt-10.03.2023-goda-11.03.2023-goda_Stranitsa_17.jpg" width="108px"></a></p>
+<a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-ussr/liveborn_EBM-GH.pdf" target="_blank"><img src="https://web.archive.org/web/20240224124021im_/https://governmentussr.su/upload/medialibrary/108/rzaglrsy98lrkcl66pzdg5wtbwu8ktau/RA-M1-Suverennyy-Globalnyy-Akt-10.03.2023-goda-11.03.2023-goda_Stranitsa_17.jpg" width="108px"></a></p>
 </body>
 </html>
