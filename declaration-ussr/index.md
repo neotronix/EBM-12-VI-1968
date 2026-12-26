@@ -112,7 +112,7 @@ info@governmentussr.com https://gosbankussr.net • https://wsboh.org</span>
 <span class="font-red" style="font-style:normal;">&starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &#9733;</span><br>
 eugene.maslennikov@gmail.com • <a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-cccp/" target="_blank">https://clck.su/cccp</a><br>
 Опубликовано в 24 день месяца мая 2026 года 7535 лѣта<br>
-SHA256 1F8DE3FDC2C61647E697243FC05CDB83C12CCC75987658D584690928427CFA34
+RWA SHA256 1F8DE3FDC2C61647E697243FC05CDB83C12CCC75987658D584690928427CFA34
 
 <p>
 <a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-ussr/liveborn_EBM-GH.pdf" target="_blank"><img src="https://web.archive.org/web/20240224124021im_/https://governmentussr.su/upload/medialibrary/108/rzaglrsy98lrkcl66pzdg5wtbwu8ktau/RA-M1-Suverennyy-Globalnyy-Akt-10.03.2023-goda-11.03.2023-goda_Stranitsa_17.jpg" width="108px"></a></p>
