@@ -105,9 +105,9 @@ info@governmentussr.com https://gosbankussr.net • https://wsboh.org</span>
 <p>Настоящая Декларация вступила в силу с момента её подписания.</p>
 
 <p><span class="font-red" style="color:#800000"><b><i>Евге́ний Владисла́вович Ма́сленников-Селивёрстов</i></b></span>
-<br>правомерный держатель, выгодоприобретатель, бенефициарный владелец именных ценных бумаг:</p>
+<br>первичный кредитор, правомерный держатель, выгодоприобретатель, бенефициарный владелец именных ценных бумаг:</p>
 
-<p><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Паспорт гражданина СССР</a>: • III-СО № 688304 выдан 3/VIII 1984 года; • IV-ДА № 606724 выдан 31 мая 1995 года.
+<p><span class="font-violet">Масленников Евгений Владиславович</span><br><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Паспорт гражданина СССР</a>: • III-СО № 688304 выдан 3/VIII 1984 года; • IV-ДА № 606724 выдан 31 мая 1995 года.
 <br><a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">Свидетельство о рождении</a>: выдано бюро записей актов гражданского состояния советов народных депутатов трудящихся Республики в составе СССР 10 VII 1968 года на основании записи акта о рождении за № 1903 произведенной в государственной книге записей актов гражданского состояния о рождении 1968 года VII месяца 10 числа на основании медицинского свидетельства о рождении.</p>
 <span class="font-red" style="font-style:normal;">&starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &#9733;</span><br>
 eugene.maslennikov@gmail.com • <a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-cccp/" target="_blank">https://clck.su/cccp</a><br>
