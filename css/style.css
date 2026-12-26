@@ -22,13 +22,13 @@ color: #572d87;
 }
 
 .container {
-  width: 80%;          /* не фиксированная ширина */
+  width: 20%;          /* не фиксированная ширина */
   max-width: 1200px;  /* не шире 1200px, при большом экране может быть уже */
   margin: 0 auto;
 }
 
 .container div {
   background: #f0f0f0;
-  padding: 20px;
+  padding-right: 10px;
   box-sizing: border-box;
 }
