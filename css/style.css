@@ -35,6 +35,6 @@ color: #572d87;
     display: block;
     width: 100%;
     margin-right: 0;
-    margin-bottom: 10px; /* отступ до следующего блока */
+    margin-bottom: 20px; /* отступ до следующего блока */
   }
 }
