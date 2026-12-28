@@ -1,3 +1,6 @@
+body {
+  background-color: #eae0cd;
+}
 @media (min-width: 768px) 
 {
   .box-container {
