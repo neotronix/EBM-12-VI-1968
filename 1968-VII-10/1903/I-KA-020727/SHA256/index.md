@@ -3,7 +3,7 @@
 <!-- style type="text/css"></style -->
 <body>
 <div style="display: inline-block; float:left; width: 250px; height:; margin-right: 10px;">
-	<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946–1956).svg" width="80px" style="background: none;>
+	<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Coat_of_arms_of_the_Soviet_Union_(1946–1956).svg" width="80px" style="background: none;">
 	<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg" height="80px">
 	<span class="font-red" style="color:#800000"><b>Суверенный Союз Советских Социалистических Республик</b></span><br>
 <span style="font-size:0.8em;">СССР, Union of Soviet Socialist Republics, USSR, Soviet Union, SU 02, SUR 002.<br>
