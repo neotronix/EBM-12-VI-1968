@@ -112,7 +112,8 @@ info@governmentussr.com https://gosbankussr.net • https://wsboh.org</span>
 
 Принято за ценность. Accepted for Value. RWA SHA256 <a href="https://neotronix.github.io/EBM-12-VI-1968/1968-VII-10/1903/I-KA-020727/SHA256/" target="_blank">1F8DE3FDC2C61647E697243FC05CDB83C12CCC75987658D584690928427CFA34</a><br>
 <span class="font-red" style="font-style:normal;">&starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &starf; &#9733;</span><br>
-eugene.maslennikov@gmail.com • <a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-cccp/" target="_blank">https://clck.su/cccp</a><br>
+eugene.maslennikov@gmail.com
+<br>• <a href="https://neotronix.github.io/EBM-12-VI-1968/declaration-cccp/" target="_blank">https://clck.su/cccp</a><br>
 Опубликовано в 24 день месяца мая 2026 года 7535 лѣта<br>
 
 <p>
